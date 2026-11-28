@@ -1,0 +1,12 @@
+# Passport and personal data — never commit
+config/travelers.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store

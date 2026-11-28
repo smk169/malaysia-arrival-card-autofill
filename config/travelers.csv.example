@@ -1,0 +1,4 @@
+traveling,name,passport_number,nationality,place_of_birth,dob,sex,passport_expiry,email,country_code,mobile,transport_number,accommodation_type,accommodation_address1,accommodation_address2,accommodation_state,accommodation_city,accommodation_postcode
+Yes,John Doe,A1234567,SGP,SGP,15/01/1980,Male,30/06/2030,john@email.com,65,91234567,SGB1234A,01,123 Jalan Abc Sentosa,,01,JOHOR BAHRU,80000
+No,Jane Doe,B9876543,SGP,SGP,20/05/1982,Female,15/03/2029,jane@email.com,65,98765432,SGB1234A,01,123 Jalan Abc Sentosa,,01,JOHOR BAHRU,80000
+No,Child Doe,C5678901,SGP,SGP,10/08/2012,Male,01/12/2028,john@email.com,65,91234567,,01,123 Jalan Abc Sentosa,,01,JOHOR BAHRU,80000
